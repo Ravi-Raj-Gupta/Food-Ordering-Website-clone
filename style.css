@@ -1,0 +1,264 @@
+/* CSS Reset */
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* CSS Variables */
+:root{
+    --navbar-height: 59px;
+}
+
+/* Navigation Bar */
+#navbar{
+    display: flex;
+    align-items: center;
+    position: absolute;
+
+}
+
+/*  Navigation Bar: Logo and images */
+#logo{
+    margin: 4px 4px;
+    padding: 0px;
+}
+
+/* Navigation Bar: List styling */
+#logo img{
+    margin: 0px 10px;
+    height: 43px;
+
+}
+
+#navbar ul{
+    display: flex;
+}
+
+#navbar::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    height: 100%;
+    opacity: 0.4;
+    width: 100%;
+    /* to display your content on the strip we use z index */
+    z-index: -1;
+
+}
+
+#navbar ul li{
+    /* color: white; */
+    display: flex;
+    list-style: none;
+    font-size: 1.3rem;
+}
+
+#navbar ul li a{
+    display: block;
+    padding: 1px 31px;
+    border-radius: 19px;
+    color: white;
+    /* to remove underline we use text decoration */
+    text-decoration: none;
+}
+
+
+
+#navbar ul li a:hover{
+   color: black;
+   background-color: white;
+}
+
+/* home section */
+#home{
+    display: flex;
+    flex-direction: column;
+    padding: 12px 180px;
+    height: 530px;
+    align-items: center;
+    justify-content: center;
+}
+
+#home::before{
+    content: "";
+    position: absolute;
+    background: url('background/bg1.jpg')no-repeat center center/cover;
+    height: 70%;
+    width: 100%;
+    top: 0%;
+    opacity: 0.95;
+    /* to display your content on the strip we use z index */
+    z-index: -1;
+}
+#home h1{
+    color: white;
+    text-align: center;
+    font-size: 3.0rem;
+    /* font-family: 'Calistoga', cursive; */
+    font-family: 'Bree Serif', serif;
+     
+}
+#home p{
+    
+    /* font-family: 'Lobster', cursive */
+    font-family: 'Calistoga', cursive;
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+
+/* Utility classes */
+.primary{
+    font-size: 2.8rem; 
+    padding: 13px;
+    margin: 8px;
+
+}
+.secondary{
+    font-size: 2.8rem; 
+    padding: 12px;
+    text-align: center;
+}
+.btn{
+    padding: 4px 38px;
+    /* height: 399px; */
+    height: 35px;
+    color: rgb(0, 0, 0);
+    width: 205px;
+    font-size: 17px;
+    margin: 20px;
+    font-family: 'Merriweather', serif;
+    border: 2px solid white;
+    border-radius: 15px;
+    cursor: pointer;
+    background-color: rgb(46, 223, 61);
+}
+.center{
+    text-align: center;
+}
+
+/* Services section */
+
+.secondary{
+    font-size: 1.8rem;
+    padding: 12px;
+    padding: 19px;
+
+}
+#services{
+    margin: 15px 36px;
+    display: flex;
+}
+#services .box{
+    border: 4px solid rgb(155, 73, 73);
+    width: 346px;
+    border-radius: 24px;
+    padding: 26px;
+    margin: 13px;
+    background-color: red;
+    background-color: #fee3ff;
+}
+
+
+#services .box img{
+    height: 142px;
+    margin: 11px;
+    display: block;
+    margin: auto;
+    /* border: 1px solid white; */
+    border-radius: 12px;
+
+    
+}
+#services .box p{
+    font-family: 'Calistoga', cursive;
+}
+
+/* Clients section */
+
+#clientssection{
+    height: 323px;
+    position: relative;
+}
+
+#clientssection::before{
+    content: "";
+    position: absolute;
+    background: url('background/bg4.jpg')no-repeat center center/cover;
+    width: 100%;
+    height: 100%;
+    opacity: 0.4;   
+    z-index: -1;
+
+}
+
+#clients{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#clients img{
+    height: 131px;
+
+}
+
+.clientsitem{
+    padding: 34px;
+}
+
+/* Contact section */
+
+#Contact::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 83%;
+    opacity: 0.9;
+    z-index: -1;
+    background: url('background/contact\ us.jpg') no-repeat center center/cover;
+}
+
+footer{
+    background: black;
+    color: white;
+    padding: 9px 18px; 
+}
+
+#contactbox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+    padding-bottom: 153px;
+    
+}
+
+#contactbox input{
+    width: 100%;
+    padding: 0.5rem;
+    border: 2px solid black;
+    border-radius: 9px;
+
+}
+
+#contactbox textarea{
+    width: 100%;        
+    padding: 0.54rem;
+    border: 2px solid black;
+    border-radius: 9px;
+
+}
+
+#contactbox form{
+    width: 48%;
+}
+
+#contactbox label{
+    font-family: 'Calistoga', cursive;
+
+}
